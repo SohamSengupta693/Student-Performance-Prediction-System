@@ -1,11 +1,5 @@
 # Student Performance Prediction System
 
-A full-stack academic analytics and Machine Learning web application built for a **B.Tech Computer Science and Business Systems (CSBS)** project demonstration. The system analyzes student attendance and assessment records, predicts academic performance categories, flags at-risk students early, and provides personalized study recommendations.
-
----
-
-## 1. Problem Statement & Objectives
-
 ### Problem Statement
 Educational institutions often identify academically struggling students only after final examination results are published, leaving little time for timely intervention. Manual tracking across attendance registers and internal assessment sheets is slow and error-prone.
 
