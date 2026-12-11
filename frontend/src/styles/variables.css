@@ -1,0 +1,48 @@
+:root {
+  /* Surfaces */
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --bg-sidebar: #ffffff;
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+
+  /* Single subtle primary accent */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-soft: #eff6ff;
+
+  /* Semantic status colors (restrained) */
+  --status-excellent-bg: #ecfdf5;
+  --status-excellent-text: #047857;
+  --status-good-bg: #eff6ff;
+  --status-good-text: #1d4ed8;
+  --status-average-bg: #fffbeb;
+  --status-average-text: #b45309;
+  --status-risk-bg: #fef2f2;
+  --status-risk-text: #b91c1c;
+
+  /* Borders & shadows */
+  --border-color: #e5e7eb;
+  --border-strong: #d1d5db;
+  --shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius & layout */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --sidebar-width: 240px;
+  --sidebar-collapsed-width: 68px;
+  --topbar-height: 56px;
+}
